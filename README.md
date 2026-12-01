@@ -5,11 +5,11 @@
 </a>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME/">
+  <a href="https://www.linkedin.com/in/shehnazrangrez/">
     <img src="assets/social/linkedin.svg" height="34" alt="LinkedIn">
   </a>
   &nbsp;
-  <a href="mailto:YOUR-GMAIL-ADDRESS@gmail.com">
+  <a href="mailto:shehnazrangrez2006@gmail.com">
     <img src="assets/social/gmail.svg" height="34" alt="Email Shehnaz">
   </a>
   &nbsp;
